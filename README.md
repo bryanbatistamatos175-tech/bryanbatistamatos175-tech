@@ -2,7 +2,8 @@
   <img src="bryan-batista-soc-analyst-banner.png" width="100%" />
 </div>
 
-Bachelor of Science in Computer Science with experience in **real-time operations monitoring** and **Tier 1 IT support**, complemented by cybersecurity training completed in 2026. Focused on **SOC Analyst Level 1 (Tier 1)** roles, initial alert triage, basic log and event review, SLA compliance, incident documentation, and structured escalation in 24/7 operations.
+Bachelor of Science in Computer Science with experience in **real-time operations monitoring** and **Tier 1 IT support**, complemented by cybersecurity training completed in 2026. Focused on **SOC Analyst Level 1 (Tier 1)** roles, initial alert triage, basic log and event review, SLA compliance, incident documentation, and structured escalation in 24/7 operations. 
+Targeting SOC Analyst L1 roles internationally with visa sponsorship and relocation support.
 
 - **Location:** Santo Domingo, Dominican Republic (Open to On-site / Hybrid / Remote, night shifts, weekends, and 24/7 rotating schedules)
 - **Languages:** Spanish (Native) | English (B2 Upper-Intermediate — technical reading, alert analysis, operational communication, and report writing)

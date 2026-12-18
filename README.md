@@ -1,4 +1,9 @@
+<div align="center">
+  <img src="bryan-batista-soc-analyst-banner.png" width="100%" />
+</div>
 # Bryan Batista Matos — SOC Analyst Level 1 (Tier 1) Portfolio
+
+
 
 Bachelor of Science in Computer Science with experience in **real-time operations monitoring** and **Tier 1 IT support**, complemented by cybersecurity training completed in 2026. Focused on **SOC Analyst Level 1 (Tier 1)** roles, initial alert triage, basic log and event review, SLA compliance, incident documentation, and structured escalation in 24/7 operations.
 
